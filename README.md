@@ -67,7 +67,7 @@ Pré-requisitos: [Flutter SDK](https://docs.flutter.dev/get-started/install) ins
 emulador Android/iOS ou celular conectado (`flutter doctor` deve estar sem erros).
 
 ```bash
-git clone <URL-DO-REPOSITORIO>
+git clone <https://github.com/MichelleKaolin/Cantec_in_Flutter.git>
 cd cantec_flutter
 
 # Gera as pastas de plataforma (android, ios, ...), caso ainda não existam
